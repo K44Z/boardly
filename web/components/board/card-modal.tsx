@@ -306,11 +306,10 @@ export function CardModal({ card, onClose, onUpdate, onDelete }: CardModalProps)
 
             {/* Comments List */}
             <div className="space-y-3">
-              {comments.map((comment, index) => (
+              {comments.map((comment) => (
                 <div
                   key={comment.id}
-                  className="border border-border rounded-lg p-4 bg-background/50 animate-slide-up group"
-                  style={{ animationDelay: `${index * 0.05}s` }}
+                  className="border border-border rounded-lg p-4 bg-background/50 group"
                 >
                   <div className="flex items-start justify-between mb-2">
                     <div className="flex items-center gap-2">

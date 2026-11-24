@@ -78,7 +78,7 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
       <SidebarHeader>
          <div className="flex items-center justify-between gap-2 px-2 py-2">
             <div className="grid flex-1 text-left text-sm leading-tight group-data-[collapsible=icon]:hidden">
-              <span className="truncate font-semibold">Boardly</span>
+              <span className="truncate font-serif text-2xl font-medium leading-none">Boardly</span>
             </div>
             <SidebarTrigger className="ml-auto" />
           </div>

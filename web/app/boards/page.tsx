@@ -308,9 +308,7 @@ export default function BoardsPage() {
                     animationDelay: `${index * 0.05}s`,
                   }}
                 >
-                  <div className="border border-border rounded-lg p-6 bg-card/50 hover:bg-card hover:border-primary/50 transition-all duration-300 h-full group-hover:scale-[1.02] group-hover:shadow-lg relative cursor-pointer overflow-hidden">
-                    {/* Gradient overlay on hover */}
-                    <div className="absolute inset-0 bg-gradient-to-br from-primary/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
+                  <div className="border border-border rounded-sm p-6 bg-card hover:border-foreground/40 transition-all duration-300 h-full group-hover:shadow-[6px_6px_0_var(--border)] relative cursor-pointer overflow-hidden">
                     
                     {/* Blur overlay when dropdown is open */}
                     {openDropdownId === board.id && (

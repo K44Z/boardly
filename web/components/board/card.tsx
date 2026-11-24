@@ -126,18 +126,15 @@ export function Card({ card, onClick, isDragging = false, onAssignUser, onUnassi
       onClick={onClick}
       className={`
         relative
-        border border-border/50 rounded-xl p-4 
-        bg-gradient-to-br from-card to-card/50
-        hover:from-card hover:to-card/80
-        hover:border-primary/40
-        hover:shadow-xl hover:shadow-primary/5
-        transition-all duration-300 
+        border border-border rounded-sm p-4
+        bg-card
+        hover:border-foreground/40
+        hover:shadow-[4px_4px_0_var(--border)]
+        transition-all duration-300
         cursor-pointer group
-        backdrop-blur-sm
-        ${isDragging ? "shadow-2xl shadow-primary/20 scale-105 rotate-2" : ""}
+        ${isDragging ? "shadow-[8px_8px_0_var(--border)] scale-105 rotate-1" : ""}
       `}
     >
-      <div className="absolute inset-0 bg-gradient-to-br from-primary/0 to-primary/5 opacity-0 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" />
       
       <div className="relative z-10">
         <div className="flex items-start justify-between mb-3">
@@ -331,10 +328,6 @@ export function Card({ card, onClick, isDragging = false, onAssignUser, onUnassi
         </div>
       </div>
 
-      {/* Subtle shine effect on hover */}
-      <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-500 pointer-events-none">
-        <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-white/5 to-transparent transform -translate-x-full group-hover:translate-x-full transition-transform duration-1000" />
-      </div>
     </div>
   )
 }

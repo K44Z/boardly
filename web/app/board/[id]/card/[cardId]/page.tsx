@@ -712,7 +712,7 @@ Comments: ${comments.map(c => `${c.author}: ${c.content}`).join("\n") || "No com
             </div>
 
             {/* AI Summary */}
-            <div className="border border-border/50 rounded-xl p-6 bg-gradient-to-br from-primary/5 to-primary/10">
+            <div className="border border-border/50 rounded-sm p-6 bg-muted/60">
               <div className="flex items-center justify-between mb-4">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 rounded-full bg-primary/20 flex items-center justify-center">
@@ -890,8 +890,7 @@ Comments: ${comments.map(c => `${c.author}: ${c.content}`).join("\n") || "No com
                 {comments.map((comment, index) => (
                   <div
                     key={comment.id}
-                    className="border border-border/50 rounded-xl p-4 bg-background/50 animate-slide-up group hover:shadow-sm transition-all duration-200"
-                    style={{ animationDelay: `${index * 0.05}s` }}
+                    className="border border-border/50 rounded-xl p-4 bg-background/50 group"
                   >
                     <div className="flex items-start justify-between mb-3">
                       <div className="flex items-center gap-3">

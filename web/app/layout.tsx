@@ -1,15 +1,13 @@
 import "./globals.css"
 import type React from "react";
 import type { Metadata } from "next";
-import { Inter } from "next/font/google";
+import { serif, sans } from "@/components/landing/theme";
 import { Analytics } from "@vercel/analytics/next";
 import { Suspense } from "react";
 import { AuthProvider } from "@/contexts/auth-context";
 import { Toaster } from "@/components/ui/toaster";
 import { SidebarWrapper } from "@/components/sidebar-wrapper";
 import { ThemeProvider } from "@/components/theme-provider";
-
-const inter = Inter({ subsets: ["latin"] });
 
 export const metadata: Metadata = {
   title: "Boardly",
@@ -22,7 +20,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
-      <body className={inter.className}>
+      <body className={`${serif.variable} ${sans.variable} font-sans antialiased`}>
         <ThemeProvider
           attribute="class"
           defaultTheme="light"

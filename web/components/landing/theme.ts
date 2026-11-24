@@ -2,13 +2,13 @@ import type { CSSProperties } from "react";
 import { Cormorant_Garamond, Instrument_Sans } from "next/font/google";
 import { cn } from "@/lib/utils";
 
-const serif = Cormorant_Garamond({
+export const serif = Cormorant_Garamond({
   subsets: ["latin"],
-  weight: ["300", "400", "500"],
+  weight: ["300", "400", "500", "600"],
   style: ["normal", "italic"],
   variable: "--font-display",
 });
-const sans = Instrument_Sans({ subsets: ["latin"], variable: "--font-ui" });
+export const sans = Instrument_Sans({ subsets: ["latin"], variable: "--font-ui" });
 
 // Shared by the landing, login and signup pages.
 export const themeClass = cn(
