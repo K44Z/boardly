@@ -12,19 +12,19 @@ const chapters = [
   {
     n: "I",
     title: "Arrange",
-    art: "arrange" as const,
+    art: "shotBoard" as const,
     body: "Boards hold lists, lists hold cards. Drag a card to the next list, reorder the lists, give a card a date. Overdue and due-soon work is one question away.",
   },
   {
     n: "II",
     title: "Gather",
-    art: "gather" as const,
+    art: "shotCard" as const,
     body: "Color labels for each board. People assigned to cards, and an email to them when you do it. A thread of comments under every card, so the talk stays with the work.",
   },
   {
     n: "III",
     title: "Notice",
-    art: "notice" as const,
+    art: "shotStats" as const,
     body: "Cards per list and recent activity, to see where things pile up. Speak a note and Whisper writes it down. Prompts go to a model on your own machine.",
   },
 ];
@@ -169,7 +169,10 @@ export default function LandingPage() {
         {chapters.map((c, i) => (
           <section
             key={c.n}
-            className="mx-auto grid max-w-7xl items-center gap-12 px-6 pb-40 md:grid-cols-2 md:gap-24 md:px-10"
+            className={cn(
+              "mx-auto grid max-w-7xl items-center gap-12 px-6 pb-40 md:gap-20 md:px-10",
+              i % 2 === 1 ? "md:grid-cols-[1fr_1.3fr]" : "md:grid-cols-[1.3fr_1fr]",
+            )}
           >
             <Parallax
               distance={40}
@@ -177,7 +180,7 @@ export default function LandingPage() {
             >
               <Landscape
                 art={c.art}
-                className="aspect-[4/5] w-full rounded-t-[999px]"
+                className="w-full rounded-sm border border-[var(--ink)]/25 shadow-[0_30px_60px_-30px_rgba(43,43,40,0.35)]"
               />
             </Parallax>
             <Reveal className="max-w-md">

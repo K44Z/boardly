@@ -69,8 +69,8 @@ export default function AnalyticsPage() {
           </CardHeader>
           <CardContent className="pl-2">
             <ChartContainer config={{
-                cards_created: { label: "Cards Created", color: "hsl(var(--chart-1))" },
-                comments_made: { label: "Comments", color: "hsl(var(--chart-2))" },
+                cards_created: { label: "Cards Created", color: "var(--chart-1)" },
+                comments_made: { label: "Comments", color: "var(--chart-2)" },
             }}>
               <LineChart data={activity}>
                 <CartesianGrid vertical={false} />
@@ -97,7 +97,7 @@ export default function AnalyticsPage() {
           </CardHeader>
           <CardContent>
              <ChartContainer config={{
-                card_count: { label: "Cards", color: "hsl(var(--chart-3))" },
+                card_count: { label: "Cards", color: "var(--chart-3)" },
             }}>
               <BarChart data={cards_per_list} layout="vertical" margin={{ left: 0 }}>
                  <YAxis dataKey="list_name" type="category" width={100} tickLine={false} axisLine={false} style={{ fontSize: '12px' }} />
